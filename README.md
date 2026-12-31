@@ -2,7 +2,7 @@
 
 Welcome to my Machine Learning Internship repository at MRS.
 
-This repository contains my weekly tasks, practical exercises, and machine learning projects completed throughout the 12-week internship.
+This repository contains my weekly tasks, practical exercises, experiments, and projects completed during the 12-week Machine Learning Internship.
 
 ## Technologies & Tools
 
@@ -14,68 +14,78 @@ This repository contains my weekly tasks, practical exercises, and machine learn
 - Scikit-learn
 - Google Colab
 - Kaggle
+- Jupyter Notebook
 - GitHub
 
 ## Weekly Tasks
 
 | **Week** | **Task** | **Description** | **Status** |
 |---|---|---|---|
-| Week 01 | T01 - Setup Your ML Workspace | Environment setup and Titanic dataset exploration | Completed |
+| Week 01 | T01 - Setup Your ML Workspace | Environment setup and Titanic dataset loading | Completed |
 | Week 01 | T02 - Exploratory Data Analysis | Titanic dataset analysis and visualization | Completed |
 | Week 02 | T03 - Data Cleaning | Data preprocessing and handling missing values | Completed |
 | Week 02 | T04 - Feature Engineering | Feature creation and Logistic Regression modeling | Completed |
-| Week 03 | T02 - House Price Predictor | California Housing dataset analysis, feature engineering, and regression model comparison | Completed |
+| Week 03 | T01 - Linear Regression | Linear Regression concepts and implementation | Completed |
+| Week 03 | T02 - House Price Predictor | California Housing dataset and regression model comparison | Completed |
 
 ## Repository Structure
 
 ```text
 MRS-ML-Internship/
 │
-├── README.md
-│
 ├── W01-T01_Setup/
-│   ├── README.md
-│   └── W01-T01_Setup.ipynb
 │
 ├── W01-T02_EDA/
-│   ├── README.md
-│   ├── W01-T02_EDA.ipynb
-│   └── fare_distribution.png
 │
 ├── W02-T03_DataCleaning/
-│   ├── README.md
-│   └── W02-T03_DataCleaning.ipynb
 │
 ├── W02-T04_FeatureEngineering/
-│   ├── README.md
-│   └── W02-T04_FeatureEngineering.ipynb
 │
-└── W03-T02_HousePrice/
-    ├── README.md
-    ├── W03-T02_HousePrice.ipynb
-    ├── house_price_distribution.png
-    ├── income_vs_house_price.png
-    └── correlation_heatmap.png
+├── W03-T01_LinearRegression/
+│   ├── README.md
+│   └── W03-T01_LinearRegression.ipynb
+│
+├── W03-T02_HousePrice/
+│   ├── README.md
+│   ├── W03-T02_HousePrice.ipynb
+│   └── chart_images/
+│
+└── README.md
 ```
 
 ## Projects
 
-### House Price Predictor
+### W03-T02: House Price Predictor
 
-A regression project using the California Housing dataset to predict median house values.
+A regression project using the California Housing dataset from Scikit-learn.
 
-Models implemented:
-- Linear Regression
-- Ridge Regression
-- Lasso Regression
+The project includes:
 
-Models were evaluated using:
-- Mean Absolute Error (MAE)
-- Root Mean Squared Error (RMSE)
-- R² Score
+- Exploratory Data Analysis (EDA).
+- Data visualization.
+- Feature engineering.
+- Train-test splitting.
+- Linear Regression, Ridge Regression, and Lasso Regression.
+- Hyperparameter tuning using GridSearchCV.
+- Model evaluation using MAE, RMSE, and R².
+- Lasso coefficient analysis.
 
-Linear Regression achieved the best overall performance among the three models.
+**Best Model:** Linear Regression.
 
-## About
+## Learning Objectives
 
-This repository documents my learning journey, practical experience, and progress in Machine Learning throughout the 12-week MRS Machine Learning Internship.
+- Understand fundamental Machine Learning concepts.
+- Practice data preprocessing and exploratory analysis.
+- Build and evaluate Machine Learning models.
+- Compare different algorithms.
+- Develop practical skills through hands-on projects.
+
+## Internship Information
+
+- **Organization:** MRS
+- **Program:** Machine Learning Internship
+- **Duration:** 12 Weeks
+
+---
+
+This repository documents my learning journey and practical progress in Machine Learning.
